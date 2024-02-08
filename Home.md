@@ -10,7 +10,7 @@ https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
 <img width="285" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen/assets/76851912/a921d9e9-5e04-441a-ade8-21e93643d556">
  
 ## Handbuch
-Logik für Beantwortung der Frage "Wird es heute in Stuttgart-Vaihingen regnen?"
+Logik für Beantwortung der Frage "Wird es heute in Stuttgart-Vaihingen regnen?"  
 Wenn ein Wert der vier Regenwahrscheinlichkeiten größer als 50% ist, dann JA sonst NEIN.
 
 Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden.
@@ -41,7 +41,7 @@ Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und 
 * Dynamisches Wetterbild liegt in der Quelle als SVG-Datei vor. Diese wird von Scriptable nicht unterstützt.
 
 
-## Entwicklung
+## Entwicklungsnotizen
 ### Zielsetzung
 * Widget beantwortet Frage „Wird es heute in Stuttgart-Vaihingen regnen?“
 * Anzeige Ort, Datum, Regenwahrscheinlichkeiten, Sonnenstunden
@@ -72,13 +72,4 @@ Logik: Wenn ein Wert der Regenwahrscheinlichkeiten morgens, mittags, abends grö
 * Wetterbild kann aus Quelltext rausgelesen werden (z. B. https://cs3.wettercomassets.com/wcomv5/images/icons/weather/d_2.svg) 
 Logik: Ermitteln zu welcher Tageszeit die höchste Niederschlagswahrscheinlichkeit ist
 Auslesen des Wetterbildes für die entsprechende Tageszeit
-
-### Grundaufteilung der Inhalte mit Symbolen
-<img width="259" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen/assets/76851912/fd8472c8-1dc3-4d89-b372-e4f467edd6c4">
-
-Formatierung OK
- 
-Regenwahrscheinlichkeiten und Sonnenstunden werden abgerufen
- 
-Widget vor Rückbau Stack Symbol
  
