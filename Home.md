@@ -13,8 +13,10 @@ https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
 Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden.
 
 Die Farben können als Variablen festgelegt werden.
-Ideen weitere Ausbaustufen
-•	Auto-Update-Funktion bei Eva einbauen (https://github.com/linusmimietz/Scriptable-Auto-Update)
+
+Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
+
+## Ideen weitere Ausbaustufen
 •	Caching der HTML-Daten für 30 Minuten
 Bekannte Einschränkungen/Probleme
 •	Dynamisches Wetterbild liegt in der Quelle als SVG-Datei vor. Diese wird von Scriptable nicht unterstützt.
