@@ -16,25 +16,28 @@ Die Farben können als Variablen festgelegt werden.
 
 Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
 
+## Speicherung Wetterdaten im Array
+Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und Wetterbeschreibung:
+* [1] = Abends
+* [2] = 30
+* [3] = leicht bewölkt
+* [4] = Nachts
+* [5] = 20
+* [6] = bewölkt
+* [7] = Morgens
+* [8] = 30
+* [9] = sonnig
+* [10] = Mittags
+* [11] = 0
+* [12] = klar
+
 ## Ideen weitere Ausbaustufen
 * Caching der HTML-Daten für 30 Minuten
 
 ## Bekannte Einschränkungen/Probleme
 * Dynamisches Wetterbild liegt in der Quelle als SVG-Datei vor. Diese wird von Scriptable nicht unterstützt.
-Wetterdaten im Array
-Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und Wetterbeschreibung:
-•	[1] = Abends
-•	[2] = 30
-•	[3] = leicht bewölkt
-•	[4] = Nachts
-•	[5] = 20
-•	[6] = bewölkt
-•	[7] = Morgens
-•	[8] = 30
-•	[9] = sonnig
-•	[10] = Mittags
-•	[11] = 0
-•	[12] = klar
+
+
 Entwicklung
 Zielsetzung
 •	Widget beantwortet Frage „Wird es heute in Stuttgart-Vaihingen regnen?“
