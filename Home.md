@@ -2,31 +2,14 @@
 
 Dieses Widget für iOS zeigt an, wie hoch die Regenwahrscheinlichkeit in den nächsten 24 Stunden ist. Dabei zeigt ein großes Indikator-Symbol auf den ersten Blick an, ob es regnen wird. Außerdem gibt es noch eine kurze grobe textuelle Wetterbeschreibung und es werden die Anzahl der Sonnenstunden des aktuellen Tages angezeigt.
 
-Widget „Regen Vaihingen“
-Inhaltsverzeichnis
-Dokumentation aktueller Stand	1
-Github-Repository	1
-Screenshot	1
-Beschreibung	1
-Ideen weitere Ausbaustufen	2
-Bekannte Einschränkungen/Probleme	2
-Wetterdaten im Array	2
-Entwicklung	2
-Zielsetzung	2
-Entwurf Design	2
-Entwurf Widget (positiv)	2
-Entwurf Widget (negativ)	3
-Datenquellen	3
-Grundaufteilung der Inhalte mit Symbolen	4
-Formatierung OK	5
-Regenwahrscheinlichkeiten und Sonnenstunden werden abgerufen	5
-Widget vor Rückbau Stack Symbol	5
 
-Dokumentation aktueller Stand
-Github-Repository
+## Quellcode in Github-Repository
 https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
-Screenshot
+
+## Screenshot
+<img width="285" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen/assets/76851912/a921d9e9-5e04-441a-ade8-21e93643d556">
  
+
 Beschreibung
 Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden.
 
