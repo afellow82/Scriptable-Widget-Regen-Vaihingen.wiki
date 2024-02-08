@@ -1,6 +1,6 @@
 # Widget "Regen Vaihingen"
 
-Dieses Widget für iOS zeigt an, wie hoch die Regenwahrscheinlichkeit in den nächsten 24 Stunden ist. Dabei zeigt ein großes Indikator-Symbol auf den ersten Blick an, ob es regnen wird. Außerdem gibt es noch eine kurze grobe textuelle Wetterbeschreibung und es werden die Anzahl der Sonnenstunden des aktuellen Tages angezeigt.
+Dieses Widget für iOS zeigt an, wie hoch die Regenwahrscheinlichkeit in den nächsten 24 Stunden ist. Dabei zeigt ein großes Indikator-Symbol auf den ersten Blick an, ob es regnen wird. Außerdem gibt es noch eine kurze grobe textuelle Wetterbeschreibung und es werden die Anzahl der Sonnenstunden des aktuellen Tages angezeigt. Außerdem wurden ein Tag- und ein Nachtfarbschema hinterlegt.
 
 
 ## Quellcode in Github-Repository
