@@ -15,6 +15,26 @@ Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gep
 
 ### Farbschemas
 Die Farben können als Variablen festgelegt werden.
+`//Definition Farbschema für Symbole und Text
+let lightColor = Color.black()
+let darkColor = Color.white()
+let dynColor = Color.dynamic(lightColor, darkColor)
+
+// Farben Hintergrund definieren
+let hghelloben = new Color('#D8F6CE');
+let hghellunten = new Color('#CEECF5');
+let hgdunkel = Color.black();
+let hgfarbeoben = Color.dynamic(hghelloben, hgdunkel);
+let hgfarbeunten = Color.dynamic(hghellunten, hgdunkel);
+let g = new LinearGradient();
+g.locations = [0,1];
+g.colors = [  
+  // Definition Werte durch die Kinder
+  //new Color('#D8F6CE'),
+  //new Color('#CEECF5')
+  hgfarbeoben,
+  hgfarbeunten
+  ];`
 
 ### Speicherung Wetterdaten im Array
 Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und Wetterbeschreibung:
