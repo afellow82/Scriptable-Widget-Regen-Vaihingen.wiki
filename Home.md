@@ -1,3 +1,5 @@
+# Widget "Regen Vaihingen"
+
 Dieses Widget für iOS zeigt an, wie hoch die Regenwahrscheinlichkeit in den nächsten 24 Stunden in Stuttgart-Vaihingen ist. Dabei zeigt ein großes Indikator-Symbol auf den ersten Blick an, ob es voraussichtlich regnen wird. Außerdem gibt es noch eine kurze grobe textuelle Wetterbeschreibung und es wird die Anzahl der Sonnenstunden des aktuellen Tages angezeigt. Außerdem gibt es ein Tag- und ein Nachtfarbschema.
 
 # Quellcode in GitHub-Repository
