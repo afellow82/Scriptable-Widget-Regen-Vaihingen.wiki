@@ -9,8 +9,7 @@ https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
 ## Screenshot
 <img width="285" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen/assets/76851912/a921d9e9-5e04-441a-ade8-21e93643d556">
  
-
-Beschreibung
+## Handbuch Konfiguration
 Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden.
 
 Die Farben können als Variablen festgelegt werden.
