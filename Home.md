@@ -59,9 +59,8 @@ Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-A
 ## Ideen weitere Ausbaustufen
 * Caching der HTML-Daten für 30 Minuten
 
-## Bekannte Einschränkungen/Probleme
+## Bekannte Einschränkungen / Bugs
 * Dynamisches Wetterbild liegt in der Quelle als SVG-Datei vor. Diese wird von Scriptable nicht unterstützt.
-
 
 ## Entwicklungsnotizen
 ### Zielsetzung
