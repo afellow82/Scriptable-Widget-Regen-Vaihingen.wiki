@@ -11,7 +11,8 @@ https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
 ## Handbuch
 
 ### Grenzwert konfigurieren
-Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden. Standard sind "50%". `let gwRW = 50;`
+Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden. Standard sind "50%".  
+`let gwRW = 50;`
 
 ### Farbschemas
 Die Farben können als Variablen festgelegt werden.
