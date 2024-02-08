@@ -10,7 +10,7 @@ https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
  
 # Handbuch
 
-## Grenzwert konfigurieren
+## Grenzwert
 Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden. Standard sind "50%".  
 `// Definition Grenzwert für Regenwahrscheinlichkeit`  
 `let gwRW = 50;`
