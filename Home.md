@@ -15,7 +15,7 @@ Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gep
 `let gwRW = 50;`
 
 ### Farbschemas
-Die Farben können als Variablen festgelegt werden.
+Die Farben können als Variablen festgelegt werden.  
 `//Definition Farbschema für Symbole und Text`  
 `let lightColor = Color.black()`  
 `let darkColor = Color.white()`  
