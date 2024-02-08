@@ -38,21 +38,22 @@ Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und 
 * Dynamisches Wetterbild liegt in der Quelle als SVG-Datei vor. Diese wird von Scriptable nicht unterstützt.
 
 
-Entwicklung
-Zielsetzung
+## Entwicklung
+### Zielsetzung
 •	Widget beantwortet Frage „Wird es heute in Stuttgart-Vaihingen regnen?“
 •	Anzeige Ort, Datum, Regenwahrscheinlichkeiten, Sonnenstunden
 •	Keine Parameter (Ort fest auf Stuttgart-Vaihingen festgelegt)
 •	Größe: Medium
-Entwurf Design
+### Entwurf Design
 Entwurf Widget (positiv)
- 
+<img width="553" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen/assets/76851912/0f802f21-a639-44d0-b03a-0a7dc11ab143">
 
 Entwurf Widget (negativ)
- 
+<img width="553" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen/assets/76851912/e6375259-7b86-43a7-a497-9c045e2c9cf7">
 
-Datenquellen
-•	Allgemein: https://www.wetter.com/deutschland/stuttgart/vaihingen/DE0010287103.html
+
+### Datenquellen
+* Allgemein: https://www.wetter.com/deutschland/stuttgart/vaihingen/DE0010287103.html
  
 •	Fester Text für „Stuttgart-Vaihingen“, Datum und Regenschirm-Symbol
 •	Niederschlagswahrscheinlichkeiten (Suchen nach „Niederschlagswahrscheinlichkeit und Nie“, dann suchen nach „<span class="">“, Wert auslesen bis „&#8239;“)
