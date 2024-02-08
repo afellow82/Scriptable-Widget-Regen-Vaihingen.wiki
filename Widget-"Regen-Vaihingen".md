@@ -1,21 +1,19 @@
-# Widget "Regen Vaihingen"
-
 Dieses Widget für iOS zeigt an, wie hoch die Regenwahrscheinlichkeit in den nächsten 24 Stunden in Stuttgart-Vaihingen ist. Dabei zeigt ein großes Indikator-Symbol auf den ersten Blick an, ob es voraussichtlich regnen wird. Außerdem gibt es noch eine kurze grobe textuelle Wetterbeschreibung und es wird die Anzahl der Sonnenstunden des aktuellen Tages angezeigt. Außerdem gibt es ein Tag- und ein Nachtfarbschema.
 
-## Quellcode in GitHub-Repository
+# Quellcode in GitHub-Repository
 https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
 
-## Screenshot
+# Screenshot
 <img width="285" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen/assets/76851912/a921d9e9-5e04-441a-ade8-21e93643d556">
  
-## Handbuch
+# Handbuch
 
-### Grenzwert konfigurieren
+## Grenzwert konfigurieren
 Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden. Standard sind "50%".  
 `// Definition Grenzwert für Regenwahrscheinlichkeit`  
 `let gwRW = 50;`
 
-### Farbschemas
+## Farbschemas
 Die Farben können als Variablen festgelegt werden.  
 `//Definition Farbschema für Symbole und Text`  
 `let lightColor = Color.black()`  
@@ -38,7 +36,7 @@ Die Farben können als Variablen festgelegt werden.
   `hgfarbeunten`  
   `];`  
 
-### Speicherung Wetterdaten im Array
+## Speicherung Wetterdaten im Array
 Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und Wetterbeschreibung:
 * [1] = Abends
 * [2] = 30
@@ -53,11 +51,11 @@ Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und 
 * [11] = 0
 * [12] = klar
 
-### Auto-Update
+## Auto-Update
 Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
 
-## Ideen weitere Ausbaustufen
+# Ideen weitere Ausbaustufen
 * Caching der HTML-Daten für 30 Minuten
 
-## Bekannte Einschränkungen / Bugs
+# Bekannte Einschränkungen / Bugs
 * Dynamisches Wetterbild liegt in der Quelle als SVG-Datei vor. Diese wird von Scriptable nicht unterstützt. Daher ist bisher kein Laden und Anzeigen des Bildes möglich.
