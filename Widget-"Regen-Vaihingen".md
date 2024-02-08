@@ -54,8 +54,8 @@ Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und 
 ## Auto-Update
 Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
 
-# Ideen weitere Ausbaustufen
-* Caching der HTML-Daten für 30 Minuten
-
 # Bekannte Einschränkungen / Bugs
 * Dynamisches Wetterbild liegt in der Quelle als SVG-Datei vor. Diese wird von Scriptable nicht unterstützt. Daher ist bisher kein Laden und Anzeigen des Bildes möglich.
+
+# Ideen weitere Ausbaustufen
+* Caching der HTML-Daten für 30 Minuten
