@@ -1,7 +1,6 @@
 # Widget "Regen Vaihingen"
 
-Dieses Widget für iOS zeigt an, wie hoch die Regenwahrscheinlichkeit in den nächsten 24 Stunden in Stuttgart-Vaihingen ist. Dabei zeigt ein großes Indikator-Symbol auf den ersten Blick an, ob es voraussichtlich regnen wird. Außerdem gibt es noch eine kurze grobe textuelle Wetterbeschreibung und es werden die Anzahl der Sonnenstunden des aktuellen Tages angezeigt. Außerdem wurden ein Tag- und ein Nachtfarbschema hinterlegt.
-
+Dieses Widget für iOS zeigt an, wie hoch die Regenwahrscheinlichkeit in den nächsten 24 Stunden in Stuttgart-Vaihingen ist. Dabei zeigt ein großes Indikator-Symbol auf den ersten Blick an, ob es voraussichtlich regnen wird. Außerdem gibt es noch eine kurze grobe textuelle Wetterbeschreibung und es wird die Anzahl der Sonnenstunden des aktuellen Tages angezeigt. Außerdem gibt es ein Tag- und ein Nachtfarbschema.
 
 ## Quellcode in Github-Repository
 https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
@@ -10,16 +9,14 @@ https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen
 <img width="285" alt="grafik" src="https://github.com/afellow82/Scriptable-Widget-Regen-Vaihingen/assets/76851912/a921d9e9-5e04-441a-ade8-21e93643d556">
  
 ## Handbuch
-Logik für Beantwortung der Frage "Wird es heute in Stuttgart-Vaihingen regnen?"  
-Wenn ein Wert der vier Regenwahrscheinlichkeiten größer als 50% ist, dann JA sonst NEIN.
 
-Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden.
+### Grenzwert konfigurieren
+Der Grenzwert für das Umschalten von grün auf rot kann als Variable (gwRW) gepflegt werden. Standard sind "50%".
 
+### Farbschemas
 Die Farben können als Variablen festgelegt werden.
 
-Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
-
-## Speicherung Wetterdaten im Array
+### Speicherung Wetterdaten im Array
 Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und Wetterbeschreibung:
 * [1] = Abends
 * [2] = 30
@@ -33,6 +30,9 @@ Beispielbefüllung Array wetterdaten mit Tageszeit, Regenwahrscheinlichkeit und 
 * [10] = Mittags
 * [11] = 0
 * [12] = klar
+
+### Auto-Update
+Es wurde eine Auto-Update-Funktion (https://github.com/linusmimietz/Scriptable-Auto-Update) aufgebaut, bei dem der Quellcode automatisch einmal täglich aus dem GitHub-Repository geladen wird. 
 
 ## Ideen weitere Ausbaustufen
 * Caching der HTML-Daten für 30 Minuten
